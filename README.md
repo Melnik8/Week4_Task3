@@ -29,6 +29,13 @@ admin password
 gordonb abc123
 <img width="1493" height="345" alt="image" src="https://github.com/user-attachments/assets/9fc32143-1e1e-4bff-84b6-11fabe956a0a" />
 
+## Subtask 4: Decoder.
+URL Encoding
+<img width="1766" height="625" alt="image" src="https://github.com/user-attachments/assets/d172f2e0-b7af-4588-b847-e272a2371dc0" />
+
+HTML Encoding 
+<img width="1766" height="625" alt="image" src="https://github.com/user-attachments/assets/328d1ded-fc62-46b9-9c8b-c487234e053e" />
+
 
 
 
