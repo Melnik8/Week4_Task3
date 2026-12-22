@@ -19,12 +19,14 @@ Looks like the cookie is generated based on how many seconds have passed since t
 <img width="1850" height="599" alt="image" src="https://github.com/user-attachments/assets/6b216433-9001-4521-b910-effed6399bec" />
 
 In the Logger tab in Response for successful attacks on line 87 we can see a phrase "Welcome to the password protected area". For unsuccessful the phrase is "Username and/or password incorrect."
+
 Incorrect username/password example:
 <img width="1517" height="432" alt="image" src="https://github.com/user-attachments/assets/cbbbce69-f0b7-4777-bfd0-77b235b0ba13" />
 
-Correct login pairs:
-
+Correct login pairs:  
+admin password
 <img width="1517" height="432" alt="image" src="https://github.com/user-attachments/assets/bd3fcd43-60e5-426e-b572-4c1c27545d22" />
+gordonb abc123
 <img width="1493" height="345" alt="image" src="https://github.com/user-attachments/assets/9fc32143-1e1e-4bff-84b6-11fabe956a0a" />
 
 
