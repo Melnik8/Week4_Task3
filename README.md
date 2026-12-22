@@ -18,7 +18,7 @@ Looks like the cookie is generated based on how many seconds have passed since t
 
 <img width="1850" height="599" alt="image" src="https://github.com/user-attachments/assets/6b216433-9001-4521-b910-effed6399bec" />
 
-In the Logger tab in Response for successful attacks on line 87 we can see a phrase "Welcome to the password protected area". For unsuccessful the phrase is "Username and/or password incorrect."
+In Burp Suite in the **Logger** tab in Response tab for successful attacks on line 87 we can see a phrase "Welcome to the password protected area". For unsuccessful attempt the phrase is "Username and/or password incorrect."
 
 Incorrect username/password example:
 <img width="1517" height="432" alt="image" src="https://github.com/user-attachments/assets/cbbbce69-f0b7-4777-bfd0-77b235b0ba13" />
