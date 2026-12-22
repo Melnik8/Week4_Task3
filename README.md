@@ -48,6 +48,7 @@ Start of brute forcing process: 21:30 (GMT UTC+0).
 Finished at 21:41 (GMT UTC+0).  
 <img width="1322" height="314" alt="image" src="https://github.com/user-attachments/assets/3cb9c55c-07f0-4d5a-a63e-7aa1eb160103" />
 
+Therefore the brute forcing process took 11 minutes. 
 
 The full hydra command: 
 ```
