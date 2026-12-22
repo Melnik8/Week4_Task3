@@ -36,7 +36,8 @@ URL Encoding
 HTML Encoding 
 <img width="1766" height="625" alt="image" src="https://github.com/user-attachments/assets/328d1ded-fc62-46b9-9c8b-c487234e053e" />
 
-
+Decoding using Smart Decoder
+<img width="1766" height="625" alt="image" src="https://github.com/user-attachments/assets/7c9a2546-ed2e-433e-9ea2-3c8d48f1c70c" />
 
 
 
