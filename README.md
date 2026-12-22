@@ -1,7 +1,7 @@
 # Week4_Task3
 Task3
 
-## Subtask 1
+## Subtask 1: Intercepting.
 
 Listing of the last POST and GET request including timestamps and port 
 <img width="1709" height="265" alt="image" src="https://github.com/user-attachments/assets/02f88ecd-a131-4052-807f-fdcbad95f28d" />
@@ -9,10 +9,25 @@ Listing of the last POST and GET request including timestamps and port
 Entire Edited POST request in Raw format
 <img width="675" height="516" alt="image" src="https://github.com/user-attachments/assets/781839dd-2da0-44b5-9cc8-ec0e9c773d46" />
 
-## Subtask 2
+## Subtask 2: Repeater.
 
 Looks like the cookie is generated based on how many seconds have passed since the beginning of the counting time. Simple calculation suggested that the counting should have started around 1970th and googling confirmed it. The number dvwaSession=1797904687 corresponds well with expected 1.7 billion of seconds that have passed since 1.01.1970. 
 <img width="1349" height="814" alt="image" src="https://github.com/user-attachments/assets/c9b378ea-8150-446b-9220-e8183439091a" />
+
+## Subtask 3: Intruder.
+
+<img width="1850" height="599" alt="image" src="https://github.com/user-attachments/assets/6b216433-9001-4521-b910-effed6399bec" />
+
+In the Logger tab in Response for successful attacks on line 87 we can see a phrase "Welcome to the password protected area". For unsuccessful the phrase is "Username and/or password incorrect."
+Incorrect username/password example:
+<img width="1517" height="432" alt="image" src="https://github.com/user-attachments/assets/cbbbce69-f0b7-4777-bfd0-77b235b0ba13" />
+
+Correct login pairs:
+
+<img width="1517" height="432" alt="image" src="https://github.com/user-attachments/assets/bd3fcd43-60e5-426e-b572-4c1c27545d22" />
+<img width="1493" height="345" alt="image" src="https://github.com/user-attachments/assets/9fc32143-1e1e-4bff-84b6-11fabe956a0a" />
+
+
 
 
 
